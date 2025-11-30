@@ -46,52 +46,48 @@ student-attendance-management-system/
  │   └─ api-endpoints.md
  └─ README.md
 ---
-📌 Jira & GitHub Integration
+## 📌 Jira & GitHub Integration
 
 This repository is fully integrated with Jira for development tracking.
 
-Every feature and bug is linked to a Jira Issue Key (SAMS-#)
-
-Commit messages follow the format:
+- Every feature and bug is linked to a **Jira Issue Key (SAMS-#)**
+- Commit messages follow the format:
 
 SAMS-6: Added Student Registration API notes
 SAMS-7: Added Student Login UI placeholder
 
+This enables automatic visibility of commits inside Jira under the **Development panel**.
+## 📅 SDLC & Agile Practices Used
 
-This enables automatic visibility of commits inside Jira under the Development panel.
+| Activity | Tool |
+|----------|------|
+| Sprint Planning & Task Tracking | Jira |
+| Documentation | Confluence |
+| Version Control | GitHub |
+| Effort Estimation | Confluence / Spreadsheet |
+## 🧩 Current Progress
 
-📅 SDLC & Agile Practices Used
-Activity	Tool
-Sprint Planning & Task Tracking	Jira
-Documentation	Confluence
-Version Control	GitHub
-Effort Estimation	Confluence / Spreadsheet
-🧩 Current Progress
-
-✔ Project planning completed
-✔ Jira board created with Epics, Stories & Subtasks
-✔ Sprint execution started
-✔ GitHub repository initialized
+✔ Project planning completed  
+✔ Jira board created with Epics, Stories & Subtasks  
+✔ Sprint execution started  
+✔ GitHub repository initialized  
 ✔ Jira–GitHub commit linking configured
+## 📈 Future Scope (Development Phase)
 
-📈 Future Scope (Development Phase)
+- UI/UX for all roles
+- Attendance marking API
+- Automated attendance reports
+- Low attendance notifications
+## 👥 Team Members
 
-UI/UX for all roles
+| Role | Name |
+|------|------|
+| Project Manager | Sakshi H. C |
+| Developer | Sakshi S |
+| QA Engineer | Sahana |
+| UI/UX Designer | Sahana Shetty |
+| Business Analyst | Sairaj |
+| Documentation Specialist | Sanvi |
+## 📄 License
 
-Attendance marking API
-
-Automated attendance reports
-
-Low attendance notifications
-
-👥 Team Members
-Role	Name
-Project Manager	Sakshi H. C
-Developer	Sakshi S
-QA Engineer	Sahana
-UI/UX Designer	Sahana Shetty
-Business Analyst	Sairaj
-Documentation Specialist	Sanvi
-📄 License
-
-This project is intended for academic and educational purposes.
+This project is intended for **academic and educational purposes only**.
